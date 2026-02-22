@@ -1,1 +1,7 @@
-Record=TopLevelDocument|FileName=MCU.SchDoc|SheetNumber=1
+Record=TopLevelDocument|FileName=Bumper.SchDoc|SheetNumber=6
+Record=NoMainPathDocument|SourceDocument=Bumper.SchDoc|FileName=LED.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=Bumper.SchDoc|FileName=MCU.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=Bumper.SchDoc|FileName=MotorDriver.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=Bumper.SchDoc|FileName=PowerVoltageReg.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=Bumper.SchDoc|FileName=Radio.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=Bumper.SchDoc|FileName=TestPoints.SchDoc|SheetNumber=7
