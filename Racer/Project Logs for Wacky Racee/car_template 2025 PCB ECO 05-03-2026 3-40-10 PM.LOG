@@ -1,0 +1,265 @@
+Change Footprint: Footprint Not Found HTSOP16 DRV8833
+Change component parameters: Designator = "U4" ("U4"); Footprint = "HTSOP16"; UniqueID = "\QLDXSURZ" ("\QLDXSURZ")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "DRV8833 Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "\\maxwell\elecapp\AltiumDesigner\Libraries\DatasheetsNew\ENCE461\drv8833pwpr.pdf"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U2" ("U2"); Footprint = "RD_8_1"; UniqueID = "\LJZRAFXZ" ("\LJZRAFXZ")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "ADP2302ARDZ-5.0 Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "\\maxwell\elecapp\AltiumDesigner\Libraries\DatasheetsNew\ENCE461\ADP2302_2303.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Current - Output"; Value = "2A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Frequency - Switching"; Value = "700kHz"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ADP2302ARDZ-5.0-R7"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Type"; Value = "Fixed"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "ADP2302ARDZ-5.0-R7CT-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "DEV"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "Value"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Vendor"; Value = "Analog Devices Inc"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Input (Max)"; Value = "20V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Output (Min/Fixed)"; Value = "5V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U1" ("U1"); Footprint = "LQFP64_L"; UniqueID = "\GORFJJXV" ("\GORFJJXV")
+Change component parameters (AddParameter): Name = "Code_JEDEC"; Value = "MO-220VMMD-3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.atmel.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "SAM4S Series Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.atmel.com/dyn/resources/prod_documents/11100.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "SAM4S Series Summary"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.atmel.com/dyn/resources/prod_documents/11100S.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Connectivity"; Value = "I²C, IrDA, Memory Card, SPI, SSC, UART/USART, USB"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Core Processor"; Value = "ARM® Cortex®-M4"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Core Size"; Value = "32-Bit"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Data Converters"; Value = "A/D 11x12b, D/A 2x12b"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Atmel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "ATSAM4S8BA-ANR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of I/O"; Value = "47"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package / Case"; Value = "64-LQFP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "64-Pin Quad Flat No-Lead (QFN) Sawn, 9 x 9 x 1.0 mm Body, 0.5 mm Pitch, Exposed Pad"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "64PS"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageVersion"; Value = "revJ, Jul-2007"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Cut Tape (CT)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Peripherals"; Value = "Brown-out Detect/Reset, DMA, POR, PWM, WDT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Program Memory Size"; Value = "512KB (512K x 8)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Program Memory Type"; Value = "FLASH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RAM Size"; Value = "128K x 8"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Speed"; Value = "120MHz"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "ATSAM4S8BA-ANRCT-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Supply (Vcc/Vdd)"; Value = "1.62 V ~ 3.6 V"; VariantName = "[No Variations]"
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608N
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found NICH-1
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found NICH-1
+Add component: Footprint Not Found NICH-1
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC2012L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found CAPC1608L
+Add component: Footprint Not Found DO-214AA_SCL
+Add component: Footprint Not Found SMC
+Add component: Footprint Not Found WL-SMCW0603
+Add component: Footprint Not Found WL-SMCW0603
+Add component: Footprint Not Found RESC3216N
+Add component: Footprint Not Found RESC3216N
+Add component: Footprint Not Found USB TYPE C R/A T/Hole
+Add component: Footprint Not Found IDC2.54-V10D
+Add component: Footprint Not Found BATT_HEADER_3POS
+Add component: Footprint Not Found MOLEX_KK_2_HDR
+Add component: Footprint Not Found MOLEX_KK_2_HDR
+Add component: Footprint Not Found MOLEX_KK_2_HDR
+Add component: Footprint Not Found MOLEX_KK_2_HDR
+Add component: Footprint Not Found MOLEX_KK_3_HDR
+Add component: Footprint Not Found MOLEX_KK_2_HDR
+Add component: Footprint Not Found INDC3216L
+Add component: Footprint Not Found INDUCTOR5u2
+Add component: Footprint Not Found INDC3216L
+Add component: Footprint Not Found HDR1X2
+Add component: Footprint Not Found HDR1X2
+Add component: Footprint Not Found SOT23_L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC3216L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608N
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found RESC1608L
+Add component: Footprint Not Found EVQPNF05M
+Add component: Footprint Not Found EVQPNF05M
+Add component: Footprint Not Found DIP_SW_4WAY_SMD -
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found TP_1206
+Add component: Footprint Not Found SOT95P280X145-5N
+Add component: Footprint Not Found HTSOP16 DRV8833
+Add component: Footprint Not Found SOT95P280X145-5N
+Add component: Footprint Not Found NRF24
+Add component: Footprint Not Found SOT23-6_N
+Add component: Footprint Not Found 6.0X3.5-4
+Add Net: Net with name "3V3" already exists
+Add Net: Net with name "5V" already exists
+Add Net: Net with name "BATTERY MEASURE" already exists
+Add Net: Net with name "BUMPER" already exists
+Add Net: Net with name "CH1" already exists
+Add Net: Net with name "CH2" already exists
+Add Net: Net with name "CH3" already exists
+Add Net: Net with name "CH4" already exists
+Add Net: Net with name "D N" already exists
+Add Net: Net with name "D P" already exists
+Add Net: Net with name "GND" already exists
+Add Net: Net with name "H BRIDGE A1" already exists
+Add Net: Net with name "H BRIDGE A2" already exists
+Add Net: Net with name "H BRIDGE B1" already exists
+Add Net: Net with name "H BRIDGE B2" already exists
+Add Net: Net with name "H BRIDGE C1" already exists
+Add Net: Net with name "H BRIDGE C2" already exists
+Add Net: Net with name "H BRIDGE D1" already exists
+Add Net: Net with name "H BRIDGE D2" already exists
+Add Net: Net with name "LED DIR" already exists
+Add Net: Net with name "LED SIGNAL" already exists
+Add Net: Net with name "LED STRIP" already exists
+Add Net: Net with name "MOTOR A1" already exists
+Add Net: Net with name "MOTOR A2" already exists
+Add Net: Net with name "MOTOR B1" already exists
+Add Net: Net with name "MOTOR B2" already exists
+Add Net: Net with name "MOTOR C1" already exists
+Add Net: Net with name "MOTOR C2" already exists
+Add Net: Net with name "MOTOR D1" already exists
+Add Net: Net with name "MOTOR D2" already exists
+Add Net: Net with name "MOTOR ENABLE 2" already exists
+Add Net: Net with name "MOTOR ENABLE" already exists
+Add Net: Net with name "MOTOR FAULT 2" already exists
+Add Net: Net with name "MOTOR FAULT" already exists
+Add Net: Net with name "NetC1_2" already exists
+Add Net: Net with name "NetC2_2" already exists
+Add Net: Net with name "NetC4_1" already exists
+Add Net: Net with name "NetC12_1" already exists
+Add Net: Net with name "NetC13_1" already exists
+Add Net: Net with name "NetC16_1" already exists
+Add Net: Net with name "NetC16_2" already exists
+Add Net: Net with name "NetC20_2" already exists
+Add Net: Net with name "NetC22_1" already exists
+Add Net: Net with name "NetC24_1" already exists
+Add Net: Net with name "NetC25_1" already exists
+Add Net: Net with name "NetC27_1" already exists
+Add Net: Net with name "NetC30_2" already exists
+Add Net: Net with name "NetC32_2" already exists
+Add Net: Net with name "NetC33_2" already exists
+Add Net: Net with name "NetD1_2" already exists
+Add Net: Net with name "NetDL1_1" already exists
+Add Net: Net with name "NetDL2_1" already exists
+Add Net: Net with name "NetF1_1" already exists
+Add Net: Net with name "NetF2_1" already exists
+Add Net: Net with name "NetF2_2" already exists
+Add Net: Net with name "NetH1_A5" already exists
+Add Net: Net with name "NetH1_B5" already exists
+Add Net: Net with name "NetP1_1" already exists
+Add Net: Net with name "NetP1_2" already exists
+Add Net: Net with name "NetR1_2" already exists
+Add Net: Net with name "NetR2_2" already exists
+Add Net: Net with name "NetR17_2" already exists
+Add Net: Net with name "NetR??_1" already exists
+Add Net: Net with name "NetR??_1" already exists
+Add Net: Net with name "NetTP2_1" already exists
+Add Net: Net with name "NetTP?_1" already exists
+Add Net: Net with name "nRST" already exists
+Add Net: Net with name "RADIO CE" already exists
+Add Net: Net with name "RADIO CSN" already exists
+Add Net: Net with name "RADIO ENABLE" already exists
+Add Net: Net with name "RADIO IRQ" already exists
+Add Net: Net with name "RADIO MISO" already exists
+Add Net: Net with name "RADIO MOSI" already exists
+Add Net: Net with name "RADIO SCK" already exists
+Add Net: Net with name "SLEEP" already exists
+Add Net: Net with name "STAT0" already exists
+Add Net: Net with name "STAT1" already exists
+Add Net: Net with name "SWCLK" already exists
+Add Net: Net with name "SWDIO" already exists
+Add Net: Net with name "USB DETECT" already exists
+Add Net: Net with name "VBATTERY" already exists
+Add Net: Net with name "VBUS" already exists
+Add Class: Class already exists: MCU
+Add Class: Class already exists: Peripherals
+Add Class: Class already exists: PowerAndMotor
+Add Differential Pair: Number of nets in differential pair D N is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair D P is 1 instead of 2
+Added Rule: Name=Schematic Supply Nets_5
+Added Rule: Name=Schematic Supply Nets_6
+Added Rule: Name=Schematic Supply Nets_7
+Added Rule: Name=Schematic Supply Nets_8
+Added Rule: Name=Schematic Supply Nets_9
