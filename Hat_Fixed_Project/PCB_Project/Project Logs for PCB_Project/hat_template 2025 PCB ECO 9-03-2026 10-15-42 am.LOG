@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=LED_CON Pin=TP15-1
+Removed Pin From Net: NetName=LED_CON Pin=U1-52
+Removed Pin From Net: NetName=LED_CON Pin=U6-3
+Change Net Name : Old Net Name=LED_CON New Net Name=+3V3
+Added Pin To Net: NetName=LED_CON Pin=TP15-1
+Added Pin To Net: NetName=LED_CON Pin=U1-52
+Added Pin To Net: NetName=LED_CON Pin=U6-3
+Added Net: Name=LED_CON
+Added Rule: Name=Schematic Supply Nets_6
