@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=LED SIGNAL Pin=TP14-1
+Removed Pin From Net: NetName=RADIO IRQ Pin=U1-9
+Removed Pin From Net: NetName=RADIO CE Pin=U1-19
+Removed Pin From Net: NetName=RADIO CSN Pin=U1-20
+Removed Pin From Net: NetName=LED SIGNAL Pin=U1-29
+Added Pin To Net: NetName=RADIO IRQ Pin=U1-29
+Added Pin To Net: NetName=RADIO CE Pin=U1-30
+Added Pin To Net: NetName=RADIO CSN Pin=U1-31

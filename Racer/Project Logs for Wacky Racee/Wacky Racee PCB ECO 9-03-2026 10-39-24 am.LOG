@@ -1,0 +1,47 @@
+Removed Pin From Net: NetName=5V Pin=C17-2
+Removed Pin From Net: NetName=5V Pin=C18-2
+Removed Pin From Net: NetName=5V Pin=L2-2
+Removed Pin From Net: NetName=CH1 Pin=TP5-1
+Removed Pin From Net: NetName=CH2 Pin=TP6-1
+Removed Pin From Net: NetName=CH3 Pin=TP7-1
+Removed Pin From Net: NetName=CH4 Pin=TP8-1
+Removed Pin From Net: NetName=GND Pin=TP11-1
+Removed Pin From Net: NetName=3V3 Pin=TP22-1
+Removed Pin From Net: NetName=GND Pin=TP23-1
+Removed Pin From Net: NetName=5V Pin=TP24-1
+Removed Pin From Net: NetName=GND Pin=TP30-1
+Removed Pin From Net: NetName=3V3 Pin=TP36-1
+Removed Pin From Net: NetName=5V Pin=TP37-1
+Removed Pin From Net: NetName=5V Pin=TP39-1
+Removed Pin From Net: NetName=5V Pin=U2-5
+Removed Member From Class: ClassName=PowerAndMotor Member=C10
+Removed Member From Class: ClassName=PowerAndMotor Member=C11
+Removed Member From Class: ClassName=MCU Member=TP5
+Removed Member From Class: ClassName=MCU Member=TP6
+Removed Member From Class: ClassName=MCU Member=TP7
+Removed Member From Class: ClassName=MCU Member=TP8
+Removed Member From Class: ClassName=MCU Member=TP11
+Removed Member From Class: ClassName=MCU Member=TP22
+Removed Member From Class: ClassName=MCU Member=TP23
+Removed Member From Class: ClassName=PowerAndMotor Member=TP30
+Removed Member From Class: ClassName=Peripherals Member=TP36
+Removed Member From Class: ClassName=Peripherals Member=TP37
+Removed Member From Class: ClassName=Peripherals Member=TP39
+Added Component: Designator=R20(RESC1608L)
+Add component (AddParameter): Name = "Storage Location"; Value = "PCB Assembly WS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=5V Pin=R20-2
+Added Pin To Net: NetName=NetC17_2 Pin=C17-2
+Added Pin To Net: NetName=NetC17_2 Pin=C18-2
+Added Pin To Net: NetName=NetC17_2 Pin=L2-2
+Added Pin To Net: NetName=NetC17_2 Pin=R20-1
+Added Pin To Net: NetName=NetC17_2 Pin=TP24-1
+Added Pin To Net: NetName=NetC17_2 Pin=U2-5
+Added Net: Name=NetC17_2
+Add Differential Pair: Number of nets in differential pair D N is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair D P is 1 instead of 2
+Added Member To Class: ClassName=PowerAndMotor Member=Component R20 0R
+Added Member To Class: ClassName=MCU Member=Component U1 ATSAM4S8BA-ANR
+Added Member To Class: ClassName=PowerAndMotor Member=Component U3 CAT6219-330TDGT3
+Added Member To Class: ClassName=PowerAndMotor Member=Component U4 DRV8833
