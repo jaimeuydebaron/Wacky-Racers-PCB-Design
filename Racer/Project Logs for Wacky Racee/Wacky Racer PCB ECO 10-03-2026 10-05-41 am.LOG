@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=MOTOR D1 Pin=U1-23
+Added Pin To Net: NetName=RADIO ENABLE Pin=U1-19
+Added Pin To Net: NetName=RADIO CE Pin=U1-20
+Added Pin To Net: NetName=RADIO IRQ Pin=U1-23

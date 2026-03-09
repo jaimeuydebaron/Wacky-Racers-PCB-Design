@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=STAT1 Pin=U1-5
+Removed Pin From Net: NetName=STAT0 Pin=U1-6
+Added Pin To Net: NetName=STAT0 Pin=U1-15
+Added Pin To Net: NetName=STAT1 Pin=U1-16

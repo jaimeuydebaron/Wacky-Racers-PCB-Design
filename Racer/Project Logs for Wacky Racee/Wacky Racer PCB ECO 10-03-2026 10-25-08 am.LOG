@@ -1,0 +1,170 @@
+Removed Member From Class: ClassName=MCU Member=C35
+Removed Member From Class: ClassName=MCU Member=C36
+Removed Member From Class: ClassName=Peripherals Member=C37
+Removed Member From Class: ClassName=MCU Member=C38
+Removed Member From Class: ClassName=MCU Member=C39
+Removed Member From Class: ClassName=PowerAndMotor Member=H8
+Removed Member From Class: ClassName=PowerAndMotor Member=R20
+Removed Member From Class: ClassName=MCU Member=R21
+Removed Member From Class: ClassName=MCU Member=R22
+Change Component Designator: OldDesignator=C1 NewDesignator=C5
+Change Component Designator: OldDesignator=C2 NewDesignator=C6
+Change Component Designator: OldDesignator=C3 NewDesignator=C7
+Change Component Designator: OldDesignator=C4 NewDesignator=C8
+Change Component Designator: OldDesignator=C5 NewDesignator=C9
+Change Component Designator: OldDesignator=C6 NewDesignator=C10
+Change Component Designator: OldDesignator=C7 NewDesignator=C11
+Change Component Designator: OldDesignator=C8 NewDesignator=C12
+Change Component Designator: OldDesignator=C9 NewDesignator=C13
+Change Component Designator: OldDesignator=C10 NewDesignator=C14
+Change Component Designator: OldDesignator=C11 NewDesignator=C15
+Change Component Designator: OldDesignator=C12 NewDesignator=C16
+Change Component Designator: OldDesignator=C13 NewDesignator=C17
+Change Component Designator: OldDesignator=C14 NewDesignator=C18
+Change Component Designator: OldDesignator=C15 NewDesignator=C19
+Change Component Designator: OldDesignator=C16 NewDesignator=C20
+Change Component Designator: OldDesignator=C17 NewDesignator=C21
+Change Component Designator: OldDesignator=C18 NewDesignator=C22
+Change Component Designator: OldDesignator=C19 NewDesignator=C23
+Change Component Designator: OldDesignator=C20 NewDesignator=C24
+Change Component Designator: OldDesignator=C21 NewDesignator=C25
+Change Component Designator: OldDesignator=C22 NewDesignator=C26
+Change Component Designator: OldDesignator=C23 NewDesignator=C27
+Change Component Designator: OldDesignator=C24 NewDesignator=C28
+Change Component Designator: OldDesignator=C25 NewDesignator=C29
+Change Component Designator: OldDesignator=C26 NewDesignator=C30
+Change Component Designator: OldDesignator=C27 NewDesignator=C31
+Change Component Designator: OldDesignator=C28 NewDesignator=C33
+Change Component Designator: OldDesignator=C29 NewDesignator=C34
+Change Component Designator: OldDesignator=C30 NewDesignator=C36
+Change Component Designator: OldDesignator=C31 NewDesignator=C37
+Change Component Designator: OldDesignator=C32 NewDesignator=C38
+Change Component Designator: OldDesignator=C33 NewDesignator=C39
+Change Component Designator: OldDesignator=C34 NewDesignator=C35
+Change Component Designator: OldDesignator=C35 NewDesignator=C1
+Change Component Designator: OldDesignator=C36 NewDesignator=C2
+Change Component Designator: OldDesignator=C37 NewDesignator=C32
+Change Component Designator: OldDesignator=C38 NewDesignator=C3
+Change Component Designator: OldDesignator=C39 NewDesignator=C4
+Change Component Designator: OldDesignator=H1 NewDesignator=H2
+Change Component Designator: OldDesignator=H2 NewDesignator=H1
+Change Component Designator: OldDesignator=H4 NewDesignator=H3
+Change Component Designator: OldDesignator=H5 NewDesignator=H4
+Change Component Designator: OldDesignator=H6 NewDesignator=H7
+Change Component Designator: OldDesignator=H7 NewDesignator=H5
+Change Component Designator: OldDesignator=H8 NewDesignator=H6
+Change Component Designator: OldDesignator=H9 NewDesignator=H8
+Change Component Designator: OldDesignator=H10 NewDesignator=H9
+Change Component Designator: OldDesignator=R1 NewDesignator=R7
+Change Component Designator: OldDesignator=R2 NewDesignator=R8
+Change Component Designator: OldDesignator=R3 NewDesignator=R9
+Change Component Designator: OldDesignator=R4 NewDesignator=R10
+Change Component Designator: OldDesignator=R5 NewDesignator=R11
+Change Component Designator: OldDesignator=R6 NewDesignator=R2
+Change Component Designator: OldDesignator=R7 NewDesignator=R5
+Change Component Designator: OldDesignator=R8 NewDesignator=R3
+Change Component Designator: OldDesignator=R9 NewDesignator=R6
+Change Component Designator: OldDesignator=R10 NewDesignator=R14
+Change Component Designator: OldDesignator=R11 NewDesignator=R12
+Change Component Designator: OldDesignator=R12 NewDesignator=R15
+Change Component Designator: OldDesignator=R13 NewDesignator=R17
+Change Component Designator: OldDesignator=R14 NewDesignator=R16
+Change Component Designator: OldDesignator=R15 NewDesignator=R19
+Change Component Designator: OldDesignator=R16 NewDesignator=R20
+Change Component Designator: OldDesignator=R17 NewDesignator=R21
+Change Component Designator: OldDesignator=R18 NewDesignator=R22
+Change Component Designator: OldDesignator=R19 NewDesignator=R18
+Change Component Designator: OldDesignator=R20 NewDesignator=R13
+Change Component Designator: OldDesignator=R21 NewDesignator=R1
+Change Component Designator: OldDesignator=R22 NewDesignator=R4
+Change Component Designator: OldDesignator=TP1 NewDesignator=TP3
+Change Component Designator: OldDesignator=TP2 NewDesignator=TP4
+Change Component Designator: OldDesignator=TP3 NewDesignator=TP1
+Change Component Designator: OldDesignator=TP4 NewDesignator=TP2
+Change Component Designator: OldDesignator=TP14 NewDesignator=TP6
+Change Component Designator: OldDesignator=TP15 NewDesignator=TP5
+Change Component Designator: OldDesignator=TP16 NewDesignator=TP7
+Change Component Designator: OldDesignator=TP17 NewDesignator=TP8
+Change Component Designator: OldDesignator=TP18 NewDesignator=TP9
+Change Component Designator: OldDesignator=TP19 NewDesignator=TP10
+Change Component Designator: OldDesignator=TP20 NewDesignator=TP11
+Change Component Designator: OldDesignator=TP21 NewDesignator=TP12
+Change Component Designator: OldDesignator=TP24 NewDesignator=TP13
+Change Component Designator: OldDesignator=TP25 NewDesignator=TP14
+Change Component Designator: OldDesignator=TP26 NewDesignator=TP15
+Change Component Designator: OldDesignator=TP27 NewDesignator=TP16
+Change Component Designator: OldDesignator=TP28 NewDesignator=TP17
+Change Component Designator: OldDesignator=TP29 NewDesignator=TP18
+Change Component Designator: OldDesignator=TP31 NewDesignator=TP19
+Change Component Designator: OldDesignator=TP32 NewDesignator=TP20
+Change Component Designator: OldDesignator=TP33 NewDesignator=TP21
+Change Component Designator: OldDesignator=TP34 NewDesignator=TP22
+Change Component Designator: OldDesignator=TP35 NewDesignator=TP23
+Change Component Designator: OldDesignator=TP38 NewDesignator=TP24
+Change Component Designator: OldDesignator=TP40 NewDesignator=TP25
+Change Component Designator: OldDesignator=TP41 NewDesignator=TP26
+Change Component Designator: OldDesignator=U6 NewDesignator=U7
+Change Component Designator: OldDesignator=U7 NewDesignator=U8
+Change Component Designator: OldDesignator=U8 NewDesignator=U6
+Added Component: Designator=MT1(MNT-HOLE_2.6mm_NPTH)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Hi-Q"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer PN"; Value = "2BV series M2.5 Clearance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "note"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "price"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "value"; Value = "M2.6 NPTH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verify"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=MT2(MNT-HOLE_2.6mm_NPTH)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Hi-Q"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer PN"; Value = "2BV series M2.5 Clearance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "note"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "price"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "value"; Value = "M2.6 NPTH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verify"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=MT3(MNT-HOLE_2.6mm_NPTH)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Hi-Q"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer PN"; Value = "2BV series M2.5 Clearance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "note"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "price"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "value"; Value = "M2.6 NPTH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verify"; Value = ""; VariantName = "[No Variations]"
+Change Net Name : Old Net Name=NetC1_2 New Net Name=NetC5_2
+Change Net Name : Old Net Name=NetC2_2 New Net Name=NetC6_2
+Change Net Name : Old Net Name=NetC4_1 New Net Name=NetC8_1
+Change Net Name : Old Net Name=NetC12_1 New Net Name=NetC16_1
+Change Net Name : Old Net Name=NetC13_1 New Net Name=NetC17_1
+Change Net Name : Old Net Name=NetC16_1 New Net Name=NetC20_1
+Change Net Name : Old Net Name=NetC16_2 New Net Name=NetC20_2
+Change Net Name : Old Net Name=NetC17_2 New Net Name=NetC21_2
+Change Net Name : Old Net Name=NetC20_2 New Net Name=NetC24_2
+Change Net Name : Old Net Name=NetC22_1 New Net Name=NetC26_1
+Change Net Name : Old Net Name=NetC24_1 New Net Name=NetC28_1
+Change Net Name : Old Net Name=NetC25_1 New Net Name=NetC29_1
+Change Net Name : Old Net Name=NetC27_1 New Net Name=NetC31_1
+Change Net Name : Old Net Name=NetC30_2 New Net Name=NetC36_2
+Change Net Name : Old Net Name=NetC32_2 New Net Name=NetC38_2
+Change Net Name : Old Net Name=NetC33_2 New Net Name=NetC39_2
+Change Net Name : Old Net Name=NetC38_2 New Net Name=NetC3_2
+Change Net Name : Old Net Name=NetC39_2 New Net Name=NetC4_2
+Change Net Name : Old Net Name=NetH1_A5 New Net Name=NetH2_A5
+Change Net Name : Old Net Name=NetH1_B5 New Net Name=NetH2_B5
+Change Net Name : Old Net Name=NetR1_2 New Net Name=NetR7_2
+Change Net Name : Old Net Name=NetR2_2 New Net Name=NetR8_2
+Change Net Name : Old Net Name=NetR10_1 New Net Name=NetR14_1
+Change Net Name : Old Net Name=NetR12_1 New Net Name=NetR15_1
+Change Net Name : Old Net Name=NetR17_2 New Net Name=NetR21_2
+Change Net Name : Old Net Name=NetTP2_1 New Net Name=NetTP4_1
+Added Member To Class: ClassName=MCU Member=Component C14 100nF
+Added Member To Class: ClassName=MCU Member=Component C15 100nF
+Added Member To Class: ClassName=MCU Member=Component C16 100nF
+Added Member To Class: ClassName=MCU Member=Component C17 4.7uF
+Added Member To Class: ClassName=Peripherals Member=Component C38 10nF
+Added Member To Class: ClassName=PowerAndMotor Member=Component H7 2 Pin Molex KK HDR
+Added Member To Class: ClassName=MCU Member=Component MT1 M2.6 NPTH
+Added Member To Class: ClassName=MCU Member=Component MT2 M2.6 NPTH
+Added Member To Class: ClassName=MCU Member=Component MT3 M2.6 NPTH
+Added Member To Class: ClassName=MCU Member=Component R10 5K1
+Added Member To Class: ClassName=MCU Member=Component R11 1R
+Added Member To Class: ClassName=PowerAndMotor Member=Component R17 10K

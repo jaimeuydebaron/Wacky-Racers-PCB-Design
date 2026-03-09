@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=RADIO ENABLE Pin=U1-23
+Added Pin To Net: NetName=RADIO CSN Pin=U1-23

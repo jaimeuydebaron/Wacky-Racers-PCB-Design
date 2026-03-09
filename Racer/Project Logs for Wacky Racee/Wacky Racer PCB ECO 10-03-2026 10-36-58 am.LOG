@@ -1,0 +1,100 @@
+Removed Pin From Net: NetName=MOTOR A1 Pin=TP7-1
+Removed Pin From Net: NetName=MOTOR A1 Pin=U1-32
+Removed Member From Class: ClassName=Peripherals Member=C2
+Removed Member From Class: ClassName=PowerAndMotor Member=C2
+Removed Member From Class: ClassName=Peripherals Member=C3
+Removed Member From Class: ClassName=PowerAndMotor Member=C3
+Removed Member From Class: ClassName=MCU Member=C33
+Removed Member From Class: ClassName=PowerAndMotor Member=C33
+Removed Member From Class: ClassName=MCU Member=C35
+Removed Member From Class: ClassName=PowerAndMotor Member=C35
+Removed Member From Class: ClassName=Peripherals Member=R4
+Removed Member From Class: ClassName=MCU Member=R12
+Removed Member From Class: ClassName=MCU Member=R21
+Removed Member From Class: ClassName=PowerAndMotor Member=R21
+Removed Member From Class: ClassName=PowerAndMotor Member=TP5
+Removed Member From Class: ClassName=MCU Member=TP7
+Removed Member From Class: ClassName=PowerAndMotor Member=TP8
+Removed Member From Class: ClassName=PowerAndMotor Member=TP10
+Removed Member From Class: ClassName=PowerAndMotor Member=TP12
+Removed Member From Class: ClassName=Peripherals Member=TP14
+Added Component: Designator=TP?(TP_1206)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Harwin Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "S1751-46R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer PN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Storage Location"; Value = "ProtoPlace"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 2"; Value = "Farnell"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "952-1478-2-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 2"; Value = "1826282"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "PC Test Point"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "TP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verify"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=LED SIGNAL Pin=U1-32
+Added Member To Class: ClassName=MCU Member=Component C1 100nF
+Added Member To Class: ClassName=MCU Member=Component C4 100nF
+Added Member To Class: ClassName=MCU Member=Component C5 27pF
+Added Member To Class: ClassName=MCU Member=Component C6 27pF
+Added Member To Class: ClassName=MCU Member=Component C7 100nF
+Added Member To Class: ClassName=MCU Member=Component C8 100nF
+Added Member To Class: ClassName=MCU Member=Component C9 100nF
+Added Member To Class: ClassName=MCU Member=Component C10 100nF
+Added Member To Class: ClassName=MCU Member=Component C11 100nF
+Added Member To Class: ClassName=MCU Member=Component C12 100nF
+Added Member To Class: ClassName=MCU Member=Component C13 100nF
+Added Member To Class: ClassName=MCU Member=Component C14 100nF
+Added Member To Class: ClassName=MCU Member=Component C15 100nF
+Added Member To Class: ClassName=MCU Member=Component C16 100nF
+Added Member To Class: ClassName=MCU Member=Component C17 4.7uF
+Added Member To Class: ClassName=PowerAndMotor Member=Component C18 100nF
+Added Member To Class: ClassName=PowerAndMotor Member=Component C19 100uF/16V
+Added Member To Class: ClassName=PowerAndMotor Member=Component C20 100nF
+Added Member To Class: ClassName=PowerAndMotor Member=Component C21 22uF/16V
+Added Member To Class: ClassName=PowerAndMotor Member=Component C22 22uF/16V
+Added Member To Class: ClassName=PowerAndMotor Member=Component C23 1uF
+Added Member To Class: ClassName=PowerAndMotor Member=Component C24 10nF
+Added Member To Class: ClassName=PowerAndMotor Member=Component C25 1uF
+Added Member To Class: ClassName=PowerAndMotor Member=Component C26 10nF
+Added Member To Class: ClassName=PowerAndMotor Member=Component C27 10uF
+Added Member To Class: ClassName=PowerAndMotor Member=Component C28 2.2uF
+Added Member To Class: ClassName=PowerAndMotor Member=Component C29 10nF
+Added Member To Class: ClassName=PowerAndMotor Member=Component C30 10uF
+Added Member To Class: ClassName=PowerAndMotor Member=Component C31 2.2uF
+Added Member To Class: ClassName=Peripherals Member=Component C32 100nF
+Added Member To Class: ClassName=Peripherals Member=Component C34 100nF
+Added Member To Class: ClassName=Peripherals Member=Component C36 10uF
+Added Member To Class: ClassName=Peripherals Member=Component C37 1uF
+Added Member To Class: ClassName=Peripherals Member=Component C38 10nF
+Added Member To Class: ClassName=Peripherals Member=Component C39 1uF
+Added Member To Class: ClassName=MCU Member=Component H2 USB4085-GF-A
+Added Member To Class: ClassName=PowerAndMotor Member=Component H6 2 Pin Molex KK HDR
+Added Member To Class: ClassName=PowerAndMotor Member=Component H7 2 Pin Molex KK HDR
+Added Member To Class: ClassName=Peripherals Member=Component H9 2 Pin Molex KK HDR
+Added Member To Class: ClassName=MCU Member=Component R1 1K
+Added Member To Class: ClassName=MCU Member=Component R3 27K
+Added Member To Class: ClassName=MCU Member=Component R4 1K
+Added Member To Class: ClassName=MCU Member=Component R7 27R
+Added Member To Class: ClassName=MCU Member=Component R8 27R
+Added Member To Class: ClassName=MCU Member=Component R9 5K1
+Added Member To Class: ClassName=MCU Member=Component R10 5K1
+Added Member To Class: ClassName=MCU Member=Component R11 1R
+Added Member To Class: ClassName=PowerAndMotor Member=Component R13 0R
+Added Member To Class: ClassName=PowerAndMotor Member=Component R14 33K
+Added Member To Class: ClassName=PowerAndMotor Member=Component R15 100K
+Added Member To Class: ClassName=PowerAndMotor Member=Component R16 15K
+Added Member To Class: ClassName=PowerAndMotor Member=Component R17 10K
+Added Member To Class: ClassName=PowerAndMotor Member=Component R19 10K
+Added Member To Class: ClassName=PowerAndMotor Member=Component R20 10K
+Added Member To Class: ClassName=Peripherals Member=Component R22 10K
+Added Member To Class: ClassName=MCU Member=Component TP3 3V3
+Added Member To Class: ClassName=MCU Member=Component TP4 Erase
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP15 5V
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP17 5V EN
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP19 H A1
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP21 H B1
+Added Member To Class: ClassName=Peripherals Member=Component TP25 BUMP
+Added Member To Class: ClassName=MCU Member=Component TP? MOT A1
+Added Member To Class: ClassName=Peripherals Member=Component U8 nRF24 SMD
