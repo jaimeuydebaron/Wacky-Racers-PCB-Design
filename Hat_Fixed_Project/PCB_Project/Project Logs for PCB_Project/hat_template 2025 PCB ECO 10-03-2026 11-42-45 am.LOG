@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=LED_CON Pin=U1-52
+Change Component Comment : Designator=TP17 Old Comment=LED_5V New Comment=LED_CON_5V
+Change Component Comment : Designator=TP6 Old Comment=USB? New Comment=USB_DETECT
+Added Pin To Net: NetName=LED_CON Pin=U1-14
