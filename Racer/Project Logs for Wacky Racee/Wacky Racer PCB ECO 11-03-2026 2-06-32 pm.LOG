@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=RADIO ENABLE Pin=U1-13
+Added Pin To Net: NetName=MOTOR FAULT 2 Pin=U1-33
+Added Pin To Net: NetName=LED DIR Pin=U1-26
+Added Net: Name=LED DIR

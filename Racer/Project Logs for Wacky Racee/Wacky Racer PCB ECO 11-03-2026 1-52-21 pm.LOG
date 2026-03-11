@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=MOTOR FAULT 2 Pin=U1-41
+Removed Pin From Net: NetName=MOTOR D1 Pin=U1-59
+Removed Pin From Net: NetName=MOTOR D2 Pin=U1-63
+Added Pin To Net: NetName=MOTOR D2 Pin=U1-3
+Added Pin To Net: NetName=MOTOR D1 Pin=U1-4
