@@ -1,0 +1,12 @@
+Change Component Comment : Designator=TP18 Old Comment=SCL New Comment=ACCEL_SCL
+Change Component Comment : Designator=TP19 Old Comment=SDA New Comment=ACCEL_SDA
+Change Component Comment : Designator=TP6 Old Comment=USB_DET New Comment=USB_DETECT
+Added Pin To Net: NetName=+5V Pin=C19-2
+Added Pin To Net: NetName=+5V Pin=L2-2
+Added Pin To Net: NetName=+5V Pin=R13-2
+Added Pin To Net: NetName=+5V Pin=TP11-1
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2
+Added Rule: Name=Schematic Supply Nets_3
+Added Rule: Name=Schematic Supply Nets_4
