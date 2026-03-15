@@ -1,0 +1,25 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: hat_template 2025.PcbDoc   16/03/2026  9:45:21 am
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : hat_template 2025-RoundHoles.TXT
+ASCII SlotHoles File : hat_template 2025-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.4mm (16mil)                                             Round             16        PTH        13.25mm (0.52inch)
+T2      0.6mm (24mil)                                             Slot              4         PTH        36.16mm (1.42inch)
+T3      0.711mm (28mil)                                           Round             72        PTH        492.53mm (19.39inch)
+T4      0.8mm (31mil)                                             Round             2         PTH        5.00mm (0.20inch)
+T5      0.85mm (33mil)                                            Round             2         PTH        9.00mm (0.35inch)
+T6      0.9mm (35mil)                                             Round             3         PTH        5.08mm (0.20inch)
+T7      1mm (39mil)                                               Round             10        PTH        22.86mm (0.90inch)
+T8      1.27mm (50mil)                                            Round             3         PTH        5.08mm (0.20inch)
+T9      1.5mm (59mil)                                             Round             1         PTH        0.00mm (0.00inch)
+T10     2.6mm (102mil)                                            Round             1         NPTH       0.00mm (0.00inch)
+T11     3.2mm (126mil)                                            Round             2         NPTH       53.40mm (2.10inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              116
+
+Total Processing Time (hh:mm:ss) : 00:00:00
