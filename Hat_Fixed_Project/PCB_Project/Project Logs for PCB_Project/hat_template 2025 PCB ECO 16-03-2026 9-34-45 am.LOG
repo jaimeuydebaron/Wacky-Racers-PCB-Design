@@ -1,0 +1,10 @@
+Change Component Footprint: Designator=MT3 Old Footprint=MNT-HOLE_3.2mm_NPTH New Footprint=MNT-HOLE_2.6mm_NPTH
+Change Component Comment : Designator=MT3 Old Comment=M3.2 NPTH New Comment=M2.6 NPTH
+Change component parameters: Designator = "MT3" ("MT3"); Footprint = "MNT-HOLE_3.2mm_NPTH"; UniqueID = "\OCWFMRHU" ("\OCWFMRHU")
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Hi-Q"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer PN"; Value = "2BV series M2.5 Clearance"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "note"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "price"; Value = "0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "value"; Value = "M2.6 NPTH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Verify"; Value = ""; VariantName = "[No Variations]"

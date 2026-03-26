@@ -1,0 +1,13 @@
+Change Component Comment : Designator=TP6 Old Comment=USB? New Comment=USB_DETECT
+Added Component: Designator=C26(CAPC1608L)
+Add component (AddParameter): Name = "Code_IPC"; Value = "1608 [0603]"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Note"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Storage Location"; Value = "PCB Assembly WS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verify"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C26-1
+Added Pin To Net: NetName=NetH4_2 Pin=C26-2
+Change Net Name : Old Net Name=NetH4_2 New Net Name=NetC26_2
+Added Member To Class: ClassName=MainSchematic Member=Component C26 100nF

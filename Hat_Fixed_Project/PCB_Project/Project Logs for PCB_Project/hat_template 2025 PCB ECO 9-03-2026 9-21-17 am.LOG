@@ -1,0 +1,70 @@
+Removed Pin From Net: NetName=NRST Pin=C29-2
+Removed Pin From Net: NetName=NRST Pin=S2-2
+Removed Pin From Net: NetName=SLEEP Pin=S3-2
+Added Component: Designator=C32(CAPC1608L)
+Add component (AddParameter): Name = "Code_IPC"; Value = "1608 [0603]"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Note"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Storage Location"; Value = "PCB Assembly WS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verify"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R28(RESC1608L)
+Add component (AddParameter): Name = "Storage Location"; Value = "PCB Assembly WS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R29(RESC1608L)
+Add component (AddParameter): Name = "Storage Location"; Value = "PCB Assembly WS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C32-1
+Added Pin To Net: NetName=VBUS Pin=C32-2
+Added Pin To Net: NetName=NRST Pin=R28-2
+Added Pin To Net: NetName=SLEEP Pin=R29-2
+Added Pin To Net: NetName=NetC29_2 Pin=C29-2
+Added Pin To Net: NetName=NetC29_2 Pin=R28-1
+Added Pin To Net: NetName=NetC29_2 Pin=S2-2
+Added Net: Name=NetC29_2
+Added Pin To Net: NetName=NetR29_1 Pin=R29-1
+Added Pin To Net: NetName=NetR29_1 Pin=S3-2
+Added Net: Name=NetR29_1
+Added Member To Class: ClassName=MainSchematic Member=Component C18 100µF/25V
+Added Member To Class: ClassName=MainSchematic Member=Component C20 10uF
+Added Member To Class: ClassName=MainSchematic Member=Component C22 1uF
+Added Member To Class: ClassName=MainSchematic Member=Component C24 4.7uF
+Added Member To Class: ClassName=MainSchematic Member=Component C26 100nF
+Added Member To Class: ClassName=MainSchematic Member=Component C28 1uF
+Added Member To Class: ClassName=MainSchematic Member=Component C29 100nF
+Added Member To Class: ClassName=MainSchematic Member=Component C30 100nF
+Added Member To Class: ClassName=MainSchematic Member=Component C31 100nF
+Added Member To Class: ClassName=MainSchematic Member=Component C32 100nF
+Added Member To Class: ClassName=MainSchematic Member=Component H2 USB4085-GF-A
+Added Member To Class: ClassName=MainSchematic Member=Component H4 3 Pin Molex KK
+Added Member To Class: ClassName=MainSchematic Member=Component R8 0R
+Added Member To Class: ClassName=MainSchematic Member=Component R9 15K
+Added Member To Class: ClassName=MainSchematic Member=Component R10 3K3
+Added Member To Class: ClassName=MainSchematic Member=Component R11 33K
+Added Member To Class: ClassName=MainSchematic Member=Component R12 10K
+Added Member To Class: ClassName=MainSchematic Member=Component R13 47K
+Added Member To Class: ClassName=MainSchematic Member=Component R14 10K
+Added Member To Class: ClassName=MainSchematic Member=Component R15 5K6
+Added Member To Class: ClassName=MainSchematic Member=Component R17 12K
+Added Member To Class: ClassName=MainSchematic Member=Component R18 10K
+Added Member To Class: ClassName=MainSchematic Member=Component R20 1K
+Added Member To Class: ClassName=MainSchematic Member=Component R22 2K2
+Added Member To Class: ClassName=MainSchematic Member=Component R28 1K
+Added Member To Class: ClassName=MainSchematic Member=Component R29 1K
+Added Member To Class: ClassName=MainSchematic Member=Component S2 EVQPNF05M
+Added Member To Class: ClassName=MainSchematic Member=Component S3 EVQPNF05M
+Added Member To Class: ClassName=MainSchematic Member=Component TP4 GND
+Added Member To Class: ClassName=MainSchematic Member=Component TP6 USB_DETECT
+Added Member To Class: ClassName=MainSchematic Member=Component TP9 SLEEP
+Added Member To Class: ClassName=MainSchematic Member=Component TP11 +5V
+Added Member To Class: ClassName=MainSchematic Member=Component TP13 RADIO_VCC
+Added Member To Class: ClassName=MainSchematic Member=Component TP14 LED_DIR
+Added Member To Class: ClassName=MainSchematic Member=Component TP15 LED_CON
+Added Member To Class: ClassName=MainSchematic Member=Component TP16 RADIO_ENABLE
+Added Member To Class: ClassName=MainSchematic Member=Component TP17 LED_CON_5V
+Added Member To Class: ClassName=MainSchematic Member=Component TP18 ACCEL_SCL
+Added Member To Class: ClassName=MainSchematic Member=Component TP19 ACCEL_SDA
+Added Member To Class: ClassName=MainSchematic Member=Component TP20 BUZZER
