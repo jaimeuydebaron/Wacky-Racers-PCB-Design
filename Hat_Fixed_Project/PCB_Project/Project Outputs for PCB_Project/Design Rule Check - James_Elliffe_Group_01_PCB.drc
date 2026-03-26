@@ -1,7 +1,7 @@
 Protel Design System Design Rule Check
 PCB File : C:\Users\ellif\Documents\Altium\Altium_Projects\ence461-wacky-races\Hat\James_Elliffe_Group_01_PCB.PcbDoc
 Date     : 16/03/2026
-Time     : 10:30:01 am
+Time     : 10:54:37 am
 
 Processing Rule : Clearance Constraint (Gap=0.2mm) (All),(All)
 Rule Violations :0
@@ -65,14 +65,14 @@ Rule Violations :18
 
 Processing Rule : Silk To Solder Mask (Clearance=0.2mm) (IsPad),(All)
    Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.2mm) Between Arc (41.5mm,33.699mm) on Top Overlay And Pad U7-1(42mm,34.025mm) on Top Layer [Top Overlay] to [Top Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.09mm < 0.2mm) Between Pad H2-1(53.955mm,65.675mm) on Multi-Layer And Track (52.265mm,65.425mm)(52.265mm,74.575mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.09mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.027mm < 0.2mm) Between Pad H2-1(53.955mm,65.675mm) on Multi-Layer And Track (52.265mm,65.425mm)(52.38mm,65.425mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.027mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.027mm < 0.2mm) Between Pad H2-1(53.955mm,65.675mm) on Multi-Layer And Track (55.53mm,65.425mm)(56.11mm,65.425mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.027mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.09mm < 0.2mm) Between Pad H2-2(53.955mm,74.325mm) on Multi-Layer And Track (52.265mm,65.425mm)(52.265mm,74.575mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.09mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.027mm < 0.2mm) Between Pad H2-2(53.955mm,74.325mm) on Multi-Layer And Track (52.265mm,74.575mm)(52.38mm,74.575mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.027mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.027mm < 0.2mm) Between Pad H2-2(53.955mm,74.325mm) on Multi-Layer And Track (55.53mm,74.575mm)(56.11mm,74.575mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.027mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.16mm < 0.2mm) Between Pad H2-3(57.335mm,65.675mm) on Multi-Layer And Track (55.53mm,65.425mm)(56.11mm,65.425mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.16mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.064mm < 0.2mm) Between Pad H2-4(57.335mm,74.325mm) on Multi-Layer And Track (55.53mm,74.575mm)(56.11mm,74.575mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.064mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.09mm < 0.2mm) Between Pad H2-1(56.955mm,66.175mm) on Multi-Layer And Track (55.265mm,65.925mm)(55.265mm,75.075mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.09mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.027mm < 0.2mm) Between Pad H2-1(56.955mm,66.175mm) on Multi-Layer And Track (55.265mm,65.925mm)(55.38mm,65.925mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.027mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.027mm < 0.2mm) Between Pad H2-1(56.955mm,66.175mm) on Multi-Layer And Track (58.53mm,65.925mm)(59.11mm,65.925mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.027mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.09mm < 0.2mm) Between Pad H2-2(56.955mm,74.825mm) on Multi-Layer And Track (55.265mm,65.925mm)(55.265mm,75.075mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.09mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.027mm < 0.2mm) Between Pad H2-2(56.955mm,74.825mm) on Multi-Layer And Track (55.265mm,75.075mm)(55.38mm,75.075mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.027mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.027mm < 0.2mm) Between Pad H2-2(56.955mm,74.825mm) on Multi-Layer And Track (58.53mm,75.075mm)(59.11mm,75.075mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.027mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.16mm < 0.2mm) Between Pad H2-3(60.335mm,66.175mm) on Multi-Layer And Track (58.53mm,65.925mm)(59.11mm,65.925mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.16mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.064mm < 0.2mm) Between Pad H2-4(60.335mm,74.825mm) on Multi-Layer And Track (58.53mm,75.075mm)(59.11mm,75.075mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.064mm]
 Rule Violations :9
 
 Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
