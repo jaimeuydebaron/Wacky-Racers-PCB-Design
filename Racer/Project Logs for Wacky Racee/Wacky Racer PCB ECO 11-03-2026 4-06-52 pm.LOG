@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=3V3 RADIO Pin=C39-2
+Added Pin To Net: NetName=3V3 RADIO Pin=L3-1
+Added Net: Name=3V3 RADIO
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP12 H A1

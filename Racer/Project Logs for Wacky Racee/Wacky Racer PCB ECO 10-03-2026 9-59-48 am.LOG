@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=RADIO IRQ Pin=U1-28
+Removed Pin From Net: NetName=RADIO CSN Pin=U1-29
+Removed Pin From Net: NetName=RADIO CE Pin=U1-30
+Removed Pin From Net: NetName=RADIO ENABLE Pin=U1-31

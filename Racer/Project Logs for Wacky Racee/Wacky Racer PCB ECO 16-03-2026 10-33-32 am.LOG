@@ -1,0 +1,40 @@
+Removed Member From Class: ClassName=PowerAndMotor Member=3V3
+Removed Member From Class: ClassName=MCU Member=M A1
+Removed Member From Class: ClassName=MCU Member=M A2
+Removed Member From Class: ClassName=MCU Member=M B2
+Removed Member From Class: ClassName=MCU Member=MT1
+Removed Member From Class: ClassName=MCU Member=MT2
+Removed Member From Class: ClassName=MCU Member=MT3
+Change Component Designator: OldDesignator=3V3 NewDesignator=TP3
+Change Component Designator: OldDesignator=3V3 NewDesignator=TP16
+Change Component Designator: OldDesignator=5V NewDesignator=TP13
+Change Component Designator: OldDesignator=5V NewDesignator=TP15
+Change Component Designator: OldDesignator=5V EN NewDesignator=TP17
+Change Component Designator: OldDesignator=BUMPER NewDesignator=TP25
+Change Component Designator: OldDesignator=ERASE NewDesignator=TP4
+Change Component Designator: OldDesignator=FAU NewDesignator=TP8
+Change Component Designator: OldDesignator=GND NewDesignator=TP18
+Change Component Designator: OldDesignator=GND NewDesignator=TP22
+Change Component Designator: OldDesignator=IN A1 NewDesignator=TP10
+Change Component Designator: OldDesignator=IN A2 NewDesignator=TP7
+Change Component Designator: OldDesignator=IN B1 NewDesignator=TP9
+Change Component Designator: OldDesignator=IN B2 NewDesignator=TP11
+Change Component Designator: OldDesignator=LED SIG NewDesignator=TP6
+Change Component Designator: OldDesignator=LED STR NewDesignator=TP24
+Change Component Designator: OldDesignator=M A1 NewDesignator=TP12
+Change Component Designator: OldDesignator=M A2 NewDesignator=TP19
+Change Component Designator: OldDesignator=M B1 NewDesignator=TP20
+Change Component Designator: OldDesignator=M B2 NewDesignator=TP21
+Change Component Designator: OldDesignator=MOT EN NewDesignator=TP5
+Change Component Designator: OldDesignator=RAD EN NewDesignator=TP26
+Change Component Designator: OldDesignator=RST NewDesignator=S1
+Change Component Designator: OldDesignator=SLEEP NewDesignator=S2
+Change Component Designator: OldDesignator=SWCLK NewDesignator=TP1
+Change Component Designator: OldDesignator=SWDIO NewDesignator=TP2
+Change Component Designator: OldDesignator=VBATT NewDesignator=TP14
+Added Member To Class: ClassName=MCU Member=Component TP7 MOT A2
+Added Member To Class: ClassName=MCU Member=Component TP10 MOT A1
+Added Member To Class: ClassName=MCU Member=Component TP11 MOT B2
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP15 5V
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP16 3V3
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP18 GND

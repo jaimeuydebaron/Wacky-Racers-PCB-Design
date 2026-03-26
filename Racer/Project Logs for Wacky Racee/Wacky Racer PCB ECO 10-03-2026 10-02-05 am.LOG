@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=CH1 Pin=U1-28
+Removed Pin From Net: NetName=CH2 Pin=U1-29
+Removed Pin From Net: NetName=CH3 Pin=U1-30
+Removed Pin From Net: NetName=CH4 Pin=U1-31
+Added Pin To Net: NetName=CH4 Pin=U1-28
+Added Pin To Net: NetName=CH3 Pin=U1-29
+Added Pin To Net: NetName=CH2 Pin=U1-30
+Added Pin To Net: NetName=CH1 Pin=U1-31

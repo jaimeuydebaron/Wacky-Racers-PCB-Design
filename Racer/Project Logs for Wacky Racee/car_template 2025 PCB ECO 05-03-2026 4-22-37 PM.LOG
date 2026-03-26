@@ -1,0 +1,96 @@
+Removed Member From Class: ClassName=MCU Member=C??
+Removed Member From Class: ClassName=Peripherals Member=TP?
+Removed Member From Class: ClassName=PowerAndMotor Member=TP?
+Change Component Designator: OldDesignator=C? NewDesignator=C36
+Change Component Designator: OldDesignator=C?? NewDesignator=C35
+Change Component Designator: OldDesignator=C?? NewDesignator=C37
+Change Component Designator: OldDesignator=R?? NewDesignator=R10
+Change Component Designator: OldDesignator=R?? NewDesignator=R12
+Change Component Designator: OldDesignator=R?? NewDesignator=R19
+Change Component Designator: OldDesignator=TP? NewDesignator=TP3
+Change Component Designator: OldDesignator=TP? NewDesignator=TP4
+Change Component Designator: OldDesignator=TP? NewDesignator=TP5
+Change Component Designator: OldDesignator=TP? NewDesignator=TP6
+Change Component Designator: OldDesignator=TP? NewDesignator=TP7
+Change Component Designator: OldDesignator=TP? NewDesignator=TP8
+Change Component Designator: OldDesignator=TP? NewDesignator=TP9
+Change Component Designator: OldDesignator=TP? NewDesignator=TP10
+Change Component Designator: OldDesignator=TP? NewDesignator=TP11
+Change Component Designator: OldDesignator=TP? NewDesignator=TP12
+Change Component Designator: OldDesignator=TP? NewDesignator=TP13
+Change Component Designator: OldDesignator=TP? NewDesignator=TP14
+Change Component Designator: OldDesignator=TP? NewDesignator=TP15
+Change Component Designator: OldDesignator=TP? NewDesignator=TP16
+Change Component Designator: OldDesignator=TP? NewDesignator=TP17
+Change Component Designator: OldDesignator=TP? NewDesignator=TP18
+Change Component Designator: OldDesignator=TP? NewDesignator=TP19
+Change Component Designator: OldDesignator=TP? NewDesignator=TP20
+Change Component Designator: OldDesignator=TP? NewDesignator=TP21
+Change Component Designator: OldDesignator=TP? NewDesignator=TP22
+Change Component Designator: OldDesignator=TP? NewDesignator=TP23
+Change Component Designator: OldDesignator=TP? NewDesignator=TP24
+Change Component Designator: OldDesignator=TP? NewDesignator=TP25
+Change Component Designator: OldDesignator=TP? NewDesignator=TP26
+Change Component Designator: OldDesignator=TP? NewDesignator=TP27
+Change Component Designator: OldDesignator=TP? NewDesignator=TP28
+Change Component Designator: OldDesignator=TP? NewDesignator=TP29
+Change Component Designator: OldDesignator=TP? NewDesignator=TP30
+Change Component Designator: OldDesignator=TP? NewDesignator=TP31
+Change Component Designator: OldDesignator=TP? NewDesignator=TP32
+Change Component Designator: OldDesignator=TP? NewDesignator=TP33
+Change Component Designator: OldDesignator=TP? NewDesignator=TP34
+Change Component Designator: OldDesignator=TP? NewDesignator=TP35
+Change Component Designator: OldDesignator=TP? NewDesignator=TP36
+Change Component Designator: OldDesignator=TP? NewDesignator=TP37
+Change Component Designator: OldDesignator=TP? NewDesignator=TP38
+Change Component Designator: OldDesignator=TP? NewDesignator=TP39
+Change Component Designator: OldDesignator=TP? NewDesignator=TP40
+Change Component Designator: OldDesignator=TP? NewDesignator=TP41
+Change Net Name : Old Net Name=NetR??_1 New Net Name=NetR10_1
+Change Net Name : Old Net Name=NetTP?_1 New Net Name=NetTP13_1
+Added Pin To Net: NetName=NetR12_1 Pin=R12-1
+Added Pin To Net: NetName=NetR12_1 Pin=U2-4
+Added Net: Name=NetR12_1
+Add Differential Pair: Number of nets in differential pair D N is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair D P is 1 instead of 2
+Added Member To Class: ClassName=MCU Member=Component C35 100nF
+Added Member To Class: ClassName=PowerAndMotor Member=Component R10 33K
+Added Member To Class: ClassName=PowerAndMotor Member=Component R19 12K
+Added Member To Class: ClassName=MCU Member=Component TP3 SWCLK
+Added Member To Class: ClassName=MCU Member=Component TP4 SWDIO
+Added Member To Class: ClassName=MCU Member=Component TP6 CH2
+Added Member To Class: ClassName=MCU Member=Component TP7 CH3
+Added Member To Class: ClassName=MCU Member=Component TP8 CH4
+Added Member To Class: ClassName=MCU Member=Component TP9 RAD IRQ
+Added Member To Class: ClassName=MCU Member=Component TP10 RAD CE
+Added Member To Class: ClassName=MCU Member=Component TP11 GND
+Added Member To Class: ClassName=MCU Member=Component TP12 RAD MOSI
+Added Member To Class: ClassName=MCU Member=Component TP13 RAD MISO
+Added Member To Class: ClassName=MCU Member=Component TP14 LED SIG
+Added Member To Class: ClassName=MCU Member=Component TP15 LED DIR
+Added Member To Class: ClassName=MCU Member=Component TP16 MOT A1
+Added Member To Class: ClassName=MCU Member=Component TP17 MOT EN
+Added Member To Class: ClassName=MCU Member=Component TP18 MOT FAU
+Added Member To Class: ClassName=MCU Member=Component TP19 MOT A2
+Added Member To Class: ClassName=MCU Member=Component TP20 MOT B1
+Added Member To Class: ClassName=MCU Member=Component TP21 MOT B2
+Added Member To Class: ClassName=MCU Member=Component TP22 3V3
+Added Member To Class: ClassName=MCU Member=Component TP23 GND
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP24 5V
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP25 PWR
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP26 5V
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP27 3V3
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP28 5V EN
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP29 GND
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP30 GND
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP31 H A1
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP32 H A2
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP33 H B1
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP34 GND
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP35 H B2
+Added Member To Class: ClassName=Peripherals Member=Component TP36 3V3
+Added Member To Class: ClassName=Peripherals Member=Component TP37 5V
+Added Member To Class: ClassName=Peripherals Member=Component TP38 LED STR
+Added Member To Class: ClassName=Peripherals Member=Component TP39 5V
+Added Member To Class: ClassName=Peripherals Member=Component TP40 BUMP
+Added Member To Class: ClassName=Peripherals Member=Component TP41 RAD EN

@@ -1,0 +1,7 @@
+Change Component Designator: OldDesignator=TP? NewDesignator=TP12
+Change Component Designator: OldDesignator=TP? NewDesignator=TP19
+Change Component Designator: OldDesignator=TP? NewDesignator=TP20
+Change Component Designator: OldDesignator=TP? NewDesignator=TP21
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP19 H A2
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP20 H B1
+Added Member To Class: ClassName=PowerAndMotor Member=Component TP21 H B2

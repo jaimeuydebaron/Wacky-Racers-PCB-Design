@@ -1,0 +1,37 @@
+Removed Pin From Net: NetName=MOTOR FAULT Pin=R19-2
+Removed Pin From Net: NetName=MOTOR FAULT 2 Pin=R20-2
+Removed Pin From Net: NetName=MOTOR ENABLE Pin=U4-1
+Removed Pin From Net: NetName=MOTOR FAULT Pin=U4-8
+Removed Pin From Net: NetName=MOTOR B1 Pin=U4-9
+Removed Pin From Net: NetName=MOTOR B2 Pin=U4-10
+Removed Pin From Net: NetName=MOTOR A2 Pin=U4-15
+Removed Pin From Net: NetName=MOTOR A1 Pin=U4-16
+Removed Pin From Net: NetName=MOTOR FAULT 2 Pin=U5-8
+Removed Pin From Net: NetName=MOTOR D1 Pin=U5-9
+Removed Pin From Net: NetName=MOTOR D2 Pin=U5-10
+Removed Pin From Net: NetName=MOTOR C2 Pin=U5-15
+Removed Pin From Net: NetName=MOTOR C1 Pin=U5-16
+Added Pin To Net: NetName=MOTOR FAULT 2 Pin=R19-2
+Added Pin To Net: NetName=MOTOR FAULT Pin=R20-2
+Added Pin To Net: NetName=MOTOR FAULT 2 Pin=U4-8
+Added Pin To Net: NetName=MOTOR D1 Pin=U4-9
+Added Pin To Net: NetName=MOTOR D2 Pin=U4-10
+Added Pin To Net: NetName=MOTOR C2 Pin=U4-15
+Added Pin To Net: NetName=MOTOR C1 Pin=U4-16
+Added Pin To Net: NetName=MOTOR FAULT Pin=U5-8
+Added Pin To Net: NetName=MOTOR B1 Pin=U5-9
+Added Pin To Net: NetName=MOTOR B2 Pin=U5-10
+Added Pin To Net: NetName=MOTOR A2 Pin=U5-15
+Added Pin To Net: NetName=MOTOR A1 Pin=U5-16
+Change Net Name : Old Net Name=H BRIDGE A1 New Net Name=H BRIDGE C1
+Change Net Name : Old Net Name=H BRIDGE A2 New Net Name=H BRIDGE C2
+Change Net Name : Old Net Name=H BRIDGE B1 New Net Name=H BRIDGE D1
+Change Net Name : Old Net Name=H BRIDGE B2 New Net Name=H BRIDGE D2
+Change Net Name : Old Net Name=H BRIDGE C1 New Net Name=H BRIDGE A1
+Change Net Name : Old Net Name=H BRIDGE C2 New Net Name=H BRIDGE A2
+Change Net Name : Old Net Name=H BRIDGE D1 New Net Name=H BRIDGE B1
+Change Net Name : Old Net Name=H BRIDGE D2 New Net Name=H BRIDGE B2
+Change Net Name : Old Net Name=MOTOR ENABLE 2 New Net Name=MOTOR ENABLE 
+Added Pin To Net: NetName=MOTOR ENABLE 2 Pin=U4-1
+Added Net: Name=MOTOR ENABLE 2
+Added Member To Class: ClassName=MCU Member=Component TP10 MOT A1

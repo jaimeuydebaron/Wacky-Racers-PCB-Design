@@ -1,0 +1,8 @@
+Add Pin To Net: Pin=U1A-28 Old Net=CH1 New Net=RADIO IRQ
+Add Pin To Net: Pin=U1A-29 Old Net=CH2 New Net=RADIO CSN
+Add Pin To Net: Pin=U1A-30 Old Net=CH3 New Net=RADIO CE
+Add Pin To Net: Pin=U1A-31 Old Net=CH4 New Net=RADIO ENABLE
+Change Pin Designator/Name:  Old Designator=U1A-28 Old Name=PWMH0/PA11 New Designator =PWML3/PA15 New Name=20
+Change Pin Designator/Name:  Old Designator=U1A-29 Old Name=PA10 New Designator =PWML2/PA16 New Name=19
+Change Pin Designator/Name:  Old Designator=U1A-30 Old Name=PA9 New Designator =AD3/PWML1/PA20 New Name=16
+Change Pin Designator/Name:  Old Designator=U1A-31 Old Name=PA8 New Designator =PWMH0/PA23 New Name=15

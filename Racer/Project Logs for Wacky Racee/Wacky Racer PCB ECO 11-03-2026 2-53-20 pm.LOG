@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=MOTOR ENABLE Pin=TP8-1
+Removed Pin From Net: NetName=MOTOR ENABLE 2 Pin=TP9-1
+Removed Pin From Net: NetName=MOTOR B1 Pin=TP12-1
+Removed Member From Class: ClassName=MCU Member=TP12
+Change Component Comment : Designator=TP5 Old Comment=LED DIR New Comment=MOT EN
+Change Component Comment : Designator=TP11 Old Comment=MOT B1 New Comment=MOT B2
+Change Component Comment : Designator=TP8 Old Comment=MOT EN New Comment=MOT FAU
+Change Component Comment : Designator=TP9 Old Comment=MOT FAU New Comment=MOT B1
+Added Pin To Net: NetName=MOTOR ENABLE Pin=TP5-1
+Added Pin To Net: NetName=LED SIGNAL Pin=TP6-1
+Added Pin To Net: NetName=MOTOR A2 Pin=TP7-1
+Added Pin To Net: NetName=MOTOR FAULT Pin=TP8-1
+Added Pin To Net: NetName=MOTOR B1 Pin=TP9-1
+Added Pin To Net: NetName=MOTOR A1 Pin=TP10-1

@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=BATTERY MEASURE Pin=U1-3
+Added Pin To Net: NetName=BATTERY MEASURE Pin=U1-14
