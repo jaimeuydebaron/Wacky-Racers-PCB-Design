@@ -1,0 +1,54 @@
+Added Component: Designator=MT1(MNT-HOLE_3.2mm_NPTH)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Hi-Q"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer PN"; Value = "3BV series M3 Clearance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "note"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "price"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "value"; Value = "M3.2 NPTH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verify"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=MT2(MNT-HOLE_3.2mm_NPTH)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Hi-Q"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer PN"; Value = "3BV series M3 Clearance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "note"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "price"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "value"; Value = "M3.2 NPTH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verify"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=MT3(MNT-HOLE_3.2mm_NPTH)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Hi-Q"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer PN"; Value = "3BV series M3 Clearance"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "note"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "price"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "ECE Dept"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "value"; Value = "M3.2 NPTH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Verify"; Value = ""; VariantName = "[No Variations]"
+Added Member To Class: ClassName=MCU Member=Component MT1 M3.2 NPTH
+Added Member To Class: ClassName=MCU Member=Component MT2 M3.2 NPTH
+Added Member To Class: ClassName=MCU Member=Component MT3 M3.2 NPTH
+Add Class Member: Failed to add class member : Component S1 EVQPNF05M
+Add Class Member: Failed to add class member : Component S2 EVQPNF05M
+Add Class Member: Failed to add class member : Component TP1 SWCLK
+Add Class Member: Failed to add class member : Component TP2 SWDIO
+Add Class Member: Failed to add class member : Component TP3 3V3
+Add Class Member: Failed to add class member : Component TP4 Erase
+Add Class Member: Failed to add class member : Component TP5 MOT EN
+Add Class Member: Failed to add class member : Component TP6 LED SIG
+Add Class Member: Failed to add class member : Component TP7 MOT A2
+Add Class Member: Failed to add class member : Component TP8 MOT FAU
+Add Class Member: Failed to add class member : Component TP9 MOT B1
+Add Class Member: Failed to add class member : Component TP10 MOT A1
+Add Class Member: Failed to add class member : Component TP11 MOT B2
+Add Class Member: Failed to add class member : Component TP12 H A1
+Add Class Member: Failed to add class member : Component TP13 5V
+Add Class Member: Failed to add class member : Component TP14 PWR
+Add Class Member: Failed to add class member : Component TP15 5V
+Add Class Member: Failed to add class member : Component TP16 3V3
+Add Class Member: Failed to add class member : Component TP17 5V EN
+Add Class Member: Failed to add class member : Component TP18 GND
+Add Class Member: Failed to add class member : Component TP19 H A2
+Add Class Member: Failed to add class member : Component TP20 H B1
+Add Class Member: Failed to add class member : Component TP21 H B2
+Add Class Member: Failed to add class member : Component TP22 GND
+Add Class Member: Failed to add class member : Component TP24 LED STR
+Add Class Member: Failed to add class member : Component TP25 BUMP
+Add Class Member: Failed to add class member : Component TP26 RAD EN
